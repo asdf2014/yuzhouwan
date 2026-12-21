@@ -236,7 +236,7 @@
         <storm.elasticsearch.version>8.0.0</storm.elasticsearch.version>
 
         <!-- hbase + hadoop -->
-        <hbase.hadoop.compat.version>${hbase.version}</hbase.hadoop.compat.version>
+        <hbase.hadoop.compat.version>3.0.1</hbase.hadoop.compat.version>
 
         <!-- redis client -->
         <redis.client.version>8.0.1</redis.client.version>
